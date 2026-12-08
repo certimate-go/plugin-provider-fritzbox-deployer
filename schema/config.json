@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "fritzbox",
+  "category": "deploy",
+  "schema": {
+    "columns": []
+  }
+}

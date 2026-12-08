@@ -1,0 +1,16 @@
+{
+  "provider_type": "fritzbox",
+  "access_provider_type": "fritzbox",
+  "binary": "fritzbox.exe",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.fritzbox.displayName",
+  "description": "Import the HTTPS certificate for the FRITZ!Box web interface.",
+  "icon": "fritzbox.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

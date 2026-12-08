@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "fritzbox",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.fritzbox.access.serverUrl",
+        "required": true,
+        "inputType": "url",
+        "default": "https://fritz.box"
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.fritzbox.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.fritzbox.access.password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.fritzbox.access.allowInsecureConnections"
+      }
+    ]
+  }
+}
