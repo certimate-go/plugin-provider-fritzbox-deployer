@@ -1,0 +1,8 @@
+{
+  "plugin.fritzbox.displayName": "FRITZ!Box",
+  "plugin.fritzbox.description": "Import the HTTPS certificate for the FRITZ!Box web interface.",
+  "plugin.fritzbox.access.serverUrl": "Server URL",
+  "plugin.fritzbox.access.username": "Username",
+  "plugin.fritzbox.access.password": "Password",
+  "plugin.fritzbox.access.allowInsecureConnections": "Skip TLS verification"
+}

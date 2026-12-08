@@ -1,0 +1,8 @@
+{
+  "plugin.fritzbox.displayName": "FRITZ!Box",
+  "plugin.fritzbox.description": "导入 FRITZ!Box 管理界面的 HTTPS 证书。",
+  "plugin.fritzbox.access.serverUrl": "服务地址",
+  "plugin.fritzbox.access.username": "用户名",
+  "plugin.fritzbox.access.password": "密码",
+  "plugin.fritzbox.access.allowInsecureConnections": "跳过 TLS 证书校验"
+}
